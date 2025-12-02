@@ -1,0 +1,37 @@
+{
+  "name": "t-mobble",
+  "version": "1.0.0",
+  "description": "A fun, installable Progressive Web App (PWA) recreation of the classic Chrome dinosaur game. Jump over obstacles, beat your high score, and enjoy the game offline!",
+  "main": "game.js",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "serve": "npx serve --listen 3000",
+    "build": "echo 'No build step needed for static site'",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:mobile": "playwright test --project='Mobile Chrome' --project='Mobile Safari'",
+    "test:responsive": "playwright test tests/responsive.spec.js",
+    "test:game": "playwright test tests/game.spec.js",
+    "test:report": "playwright show-report",
+    "test:ci": "playwright test --reporter=github",
+    "validate": "npm run test:ci"
+  },
+  "keywords": [
+    "pwa",
+    "game",
+    "dinosaur",
+    "t-rex",
+    "offline"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "canvas": "^3.2.0"
+  },
+  "dependencies": {
+    "bad-words": "^4.0.0"
+  }
+}
